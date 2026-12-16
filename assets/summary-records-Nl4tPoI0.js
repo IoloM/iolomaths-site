@@ -1,0 +1,1 @@
+var e=`summaries`;function t(e){let t=Object.values(e).sort((e,t)=>t.at-e.at);return t.length<=300?e:Object.fromEntries(t.slice(0,300).map(e=>[String(e.at),e]))}var n=e=>Object.values(e).sort((e,t)=>t.at-e.at);export{t as n,n as r,e as t};
